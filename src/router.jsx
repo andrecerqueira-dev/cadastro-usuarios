@@ -1,16 +1,22 @@
+
 import { createBrowserRouter } from "react-router-dom";
 import Home from "./pages/Home";
 import ListUsers from "./pages/ListUsers";
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <Home />,
+    },
+    {
+      path: "/lista-de-usuarios",
+      element: <ListUsers />,
+    },
+  ],
   {
-    path: "/",
-    element: <Home />,
-  },
-  {
-    path: "/lista-de-usuarios",
-    element: <ListUsers />,
-  },
-]);
+    basename: "/cadastro-usuarios",
+  }
+);
 
 export default router;
