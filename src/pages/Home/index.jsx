@@ -19,7 +19,7 @@ function Home() {
   const inputAge = useRef();
   const inputEmail = useRef();
 
-  const navigate = useNavigate() 
+  const navigate = useNavigate();
 
   async function registerNewUser() {
     await api.post("/usuarios", {
@@ -28,7 +28,7 @@ function Home() {
       name: inputName.current.value,
     });
 
-    navigate("/lista-de-usuarios")
+    navigate("/lista-de-usuarios");
   }
 
   return (
@@ -74,7 +74,9 @@ function Home() {
         </Button>
       </Form>
 
-      <Button type="button" onClick={() => navigate("/lista-de-usuarios")}>Ver Lista de Usuário</Button>
+      <Button type="button" onClick={() => navigate("/lista-de-usuarios")}>
+        Ver Lista de Usuário
+      </Button>
     </Container>
   );
 }
